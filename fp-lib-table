@@ -1,0 +1,6 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Antennas")(type "KiCad")(uri "${KIPRJMOD}/libraries/footprints/Antennas")(options "")(descr ""))
+  (lib (name "ESP_Modules")(type "KiCad")(uri "${KIPRJMOD}/libraries/footprints/ESP_Modules")(options "")(descr ""))
+  (lib (name "RF_Modules")(type "KiCad")(uri "${KIPRJMOD}/libraries/footprints/RF_Modules")(options "")(descr ""))
+)

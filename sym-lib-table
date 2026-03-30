@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "ESP_Modules")(type "KiCad")(uri "${KIPRJMOD}/libraries/symbols/ESP_Modules.kicad_sym")(options "")(descr ""))
+  (lib (name "RF_Modules")(type "KiCad")(uri "${KIPRJMOD}/libraries/symbols/RF_Modules.kicad_sym")(options "")(descr ""))
+)
