@@ -5656,7 +5656,7 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R3"
-			(at 10.16 3.65 0)
+			(at 10.16 -0.05 0)
 			(layer "F.SilkS")
 			(uuid "8837cb89-48ed-470e-90e7-c02c10675aef")
 			(effects
@@ -5859,7 +5859,7 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R1"
-			(at -2.54 3.45 0)
+			(at -2.54 0 0)
 			(layer "F.SilkS")
 			(uuid "4011d117-70e1-4d70-a5e7-ff43281733de")
 			(effects
@@ -8390,7 +8390,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "Rev. 1.0.0"
+	(gr_text "Rev. 1.0.1"
 		(at 57.2 131.3 90)
 		(layer "F.Cu")
 		(uuid "e6e1a0a4-1639-4085-8f9c-dab3f4ef7da1")
