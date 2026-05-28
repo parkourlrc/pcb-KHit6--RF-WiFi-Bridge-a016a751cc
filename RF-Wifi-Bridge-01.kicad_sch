@@ -5,8 +5,8 @@
 	(uuid "df1814d9-9cb2-4027-8f2c-41ac34a9ed44")
 	(paper "A4")
 	(title_block
-		(date "2026-05-21")
-		(rev "2.0")
+		(date "2026-05-28")
+		(rev "2.1")
 	)
 	(lib_symbols
 		(symbol "Mechanical:Housing_Pad"
