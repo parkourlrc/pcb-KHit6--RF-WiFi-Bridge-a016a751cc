@@ -56,7 +56,7 @@
 		)
 	)
 	(attr smd exclude_from_bom dnp)
-	(net_tie_pad_groups "1,2,3")
+	(net_tie_pad_groups "1,A")
 	(fp_line
 		(start -16.45 2.35)
 		(end -16.45 -4.65)
@@ -268,16 +268,6 @@
 		(uuid "98623c86-83fe-487d-a8a1-f88dcb30275e")
 	)
 	(fp_line
-		(start 4 6.55)
-		(end 19.55 6.55)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.Cu")
-		(uuid "203d5e9f-aa72-4869-a143-a8aed18facf5")
-	)
-	(fp_line
 		(start 5.55 -4.65)
 		(end 5.55 2.35)
 		(stroke
@@ -448,32 +438,6 @@
 		(layer "F.CrtYd")
 		(uuid "7abbce21-000c-4879-af33-df7a9c0e0fee")
 	)
-	(fp_text user "GND"
-		(at 1.9 7.2 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(uuid "41a6c83d-d36c-4da6-bc66-56fed4bbf152")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify right bottom)
-		)
-	)
-	(fp_text user "keep out area"
-		(at 5.85 0.4 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(uuid "ab2ecdfa-513f-4ec1-8fca-dee363adc2fe")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify right bottom)
-		)
-	)
 	(fp_text user "${REFERENCE}"
 		(at -8.55 9.95 0)
 		(layer "F.Fab")
@@ -520,9 +484,9 @@
 		)
 		(uuid "69d9609f-5685-46eb-a522-bc146a8605f8")
 	)
-	(pad "3" smd circle
-		(at 19.55 6.55 270)
-		(size 0.8 0.8)
+	(pad "A" smd circle
+		(at 19.55 6.5 270)
+		(size 1 1)
 		(layers "F.Cu")
 		(teardrops
 			(best_length_ratio 0.5)
@@ -535,7 +499,7 @@
 			(allow_two_segments yes)
 			(prefer_zone_connections yes)
 		)
-		(uuid "8c07697b-cf30-42cb-97f9-f0db45fc49b9")
+		(uuid "59cf3b83-671b-43d9-8d4e-d8b80072147f")
 	)
 	(zone
 		(net 0)

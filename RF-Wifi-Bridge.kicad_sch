@@ -6,11 +6,212 @@
 	(paper "A4")
 	(title_block
 		(title "RF-Wifi-Bridge")
-		(date "2026-04-03")
-		(rev "1.0")
+		(date "2026-05-21")
+		(rev "2.0")
 		(company "Copyright KHit6@gmx.net (according to LICENCE.txt)")
 	)
 	(lib_symbols
+		(symbol "74xGxx:74LVC1G17"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "74LVC1G17"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at -2.54 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Description" "Single Schmitt Buffer Gate, Low-Voltage CMOS"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "Single Gate Buff Schmitt LVC CMOS"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23* SOT?553* Texas?R-PDSO-G5?DCK* Texas?R-PDSO-N5?DRL* Texas?X2SON*0.8x0.8mm*P0.48mm*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "74LVC1G17_0_1"
+				(polyline
+					(pts
+						(xy -7.62 6.35) (xy -7.62 -6.35) (xy 5.08 0) (xy -7.62 6.35)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 -1.27) (xy -2.54 -1.27) (xy -2.54 1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -1.27) (xy -1.27 -1.27) (xy -1.27 1.27) (xy 0 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "74LVC1G17_1_1"
+				(pin input line
+					(at -12.7 0 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -7.62 5.08 180)
+					(length 5.08)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -5.08 10.16 270)
+					(length 5.08)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -5.08 -10.16 90)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 10.16 0 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:Antenna_Shield"
 			(pin_numbers
 				(hide yes)
@@ -1684,169 +1885,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "RF_Modules:RXB8-Receiver"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at 3.302 7.62 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "RXB8-Receiver"
-				(at 9.398 -9.398 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 7.62 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://www.eeant.com/datasheet/et-rxb-8.pdf"
-				(at 0.508 23.368 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Originally created by KHit6"
-				(at -0.508 25.654 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "RF Receiver"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "RXB8-Receiver_0_1"
-				(rectangle
-					(start -7.62 6.35)
-					(end 7.62 -7.62)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "RXB8-Receiver_1_1"
-				(pin output line
-					(at -10.16 0 0)
-					(length 2.54)
-					(name "Data"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 8.89 270)
-					(length 2.54)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -10.16 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 0 180)
-					(length 2.54)
-					(name "Antenna"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 10.16 -2.54 180)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "RF_Modules:SYN115-Transmitter"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2244,131 +2282,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+5V"
-			(power)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Value" "+5V"
-				(at 0 3.556 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+5V\""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "+5V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+5V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:GND"
 			(power)
 			(pin_numbers
@@ -2481,21 +2394,17 @@
 		)
 		(uuid "4e509d99-e870-4f55-bea7-6bcacb3ef7dc")
 	)
-	(text "optional"
-		(exclude_from_sim no)
-		(at 177.546 62.738 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "f9ad6c18-c2c2-43da-8608-71f7e74678ea")
-	)
 	(junction
 		(at 247.65 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0c007203-7a32-48c4-b562-c883960fba40")
+	)
+	(junction
+		(at 199.39 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0e3d3796-ae9d-48f7-b074-0039fdfab8ac")
 	)
 	(junction
 		(at 81.28 139.7)
@@ -2504,64 +2413,46 @@
 		(uuid "20fc47b5-3595-4c6b-a0c2-95dd4164583e")
 	)
 	(junction
-		(at 184.15 81.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2201c82d-66b7-4ad1-8598-f81c473c0bf3")
-	)
-	(junction
-		(at 199.39 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "253775a3-fd87-4312-9f6d-5849a3bc019e")
-	)
-	(junction
-		(at 184.15 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2850d556-4903-4bd7-a3e9-0d3679335971")
-	)
-	(junction
-		(at 119.38 152.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "452af6be-d4c6-49d5-b074-94f2f107768d")
-	)
-	(junction
-		(at 100.33 152.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "467bd1f7-1188-4c88-9766-625064e5d527")
-	)
-	(junction
 		(at 81.28 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4c0ff94a-b7bc-4393-bc43-b85899913e44")
 	)
 	(junction
-		(at 199.39 107.95)
+		(at 199.39 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7fa3ff03-0f06-492a-816b-17e2970eed9e")
-	)
-	(junction
-		(at 215.9 43.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9295188f-1f8f-4fc7-a70f-0eb76f2bdc39")
+		(uuid "531c39d2-0ca1-49c9-a85c-aaaa95780c46")
 	)
 	(junction
 		(at 93.98 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "94ba74a2-cb4b-48ec-bb3f-90c9b1fee1f1")
+		(uuid "68682431-96e9-4e58-8695-332f6e16fadc")
 	)
 	(junction
-		(at 106.68 152.4)
+		(at 199.39 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "9e75e266-d9bb-422c-9fac-6d97de0f228b")
+		(uuid "6f96af45-26ea-45d0-b5bb-da01d8ba5e25")
+	)
+	(junction
+		(at 93.98 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7ad6ef4b-9cdb-4203-9ea3-38829009acfe")
+	)
+	(junction
+		(at 69.85 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7b957352-e5d1-4d70-a1d0-58a5da95a73a")
+	)
+	(junction
+		(at 215.9 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9295188f-1f8f-4fc7-a70f-0eb76f2bdc39")
 	)
 	(junction
 		(at 217.17 118.11)
@@ -2576,18 +2467,6 @@
 		(uuid "ab754dfd-d5e4-439d-84be-7b3a1c7f2ca8")
 	)
 	(junction
-		(at 199.39 105.41)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bf7d74a6-b638-4af4-876b-b1176914140e")
-	)
-	(junction
-		(at 119.38 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c8d1c8ab-ad5b-450e-be4b-f5208c812211")
-	)
-	(junction
 		(at 247.65 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2600,22 +2479,22 @@
 		(uuid "d877a7e3-e307-4129-bc31-27a03cde69e0")
 	)
 	(junction
-		(at 229.87 36.83)
+		(at 229.87 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ef6d71a7-aa67-4406-b4a8-417d0abe2dee")
 	)
 	(junction
-		(at 214.63 22.86)
+		(at 214.63 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "efc1d7d0-d16b-48c4-9abf-9f79394c11c2")
 	)
 	(junction
-		(at 215.9 81.28)
+		(at 69.85 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f091b8d5-5e29-4722-92c4-26d46311116e")
+		(uuid "f9568844-0c74-4c01-8dff-afe194c386a8")
 	)
 	(no_connect
 		(at 109.22 85.09)
@@ -2646,6 +2525,14 @@
 		(uuid "7e677b3d-dc66-4bbb-9df5-45f54ed2ff13")
 	)
 	(no_connect
+		(at 205.74 68.58)
+		(uuid "a0a3bad4-91aa-4865-ac31-646ddd71c558")
+	)
+	(no_connect
+		(at 147.32 69.85)
+		(uuid "a2139b82-77cf-4c9e-8c32-819531614467")
+	)
+	(no_connect
 		(at 147.32 92.71)
 		(uuid "b9fff0da-bad1-4241-9ecd-53e5136dcfe8")
 	)
@@ -2656,6 +2543,26 @@
 	(no_connect
 		(at 109.22 92.71)
 		(uuid "edbee3f1-067f-49da-b42d-57b7766c189b")
+	)
+	(wire
+		(pts
+			(xy 107.95 142.24) (xy 107.95 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0063c98f-b271-43da-bcf1-ceece57ef49c")
+	)
+	(wire
+		(pts
+			(xy 50.8 139.7) (xy 50.8 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "037a53ca-5042-4ee5-ba4a-9290fe21cd4b")
 	)
 	(wire
 		(pts
@@ -2679,33 +2586,23 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 152.4) (xy 119.38 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d206a1f-09a0-49e5-a62b-79660c91315b")
-	)
-	(wire
-		(pts
-			(xy 132.08 139.7) (xy 119.38 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0e0c285a-bdfa-4e8e-b072-0f58ac16f8e9")
-	)
-	(wire
-		(pts
-			(xy 199.39 107.95) (xy 199.39 146.05)
+			(xy 199.39 105.41) (xy 199.39 107.95)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "0fa3961a-f77a-45bf-b109-e6778798d0fc")
+	)
+	(wire
+		(pts
+			(xy 107.95 149.86) (xy 107.95 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "130fca3c-e040-44c9-abe8-6aea2eefc1a5")
 	)
 	(wire
 		(pts
@@ -2716,6 +2613,16 @@
 			(type default)
 		)
 		(uuid "156a020b-787a-430e-9187-f097c2786fd2")
+	)
+	(wire
+		(pts
+			(xy 184.15 81.28) (xy 199.39 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1746072f-c7ac-47cd-8195-035b61d54119")
 	)
 	(wire
 		(pts
@@ -2739,17 +2646,7 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 69.85) (xy 205.74 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2091731d-a27e-4f8d-8b28-a923e0ee5214")
-	)
-	(wire
-		(pts
-			(xy 215.9 43.18) (xy 229.87 43.18)
+			(xy 215.9 77.47) (xy 229.87 77.47)
 		)
 		(stroke
 			(width 0)
@@ -2769,16 +2666,6 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 31.75) (xy 199.39 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2d164265-3db6-4acb-8448-ce2c726ccf94")
-	)
-	(wire
-		(pts
 			(xy 217.17 118.11) (xy 229.87 118.11)
 		)
 		(stroke
@@ -2789,17 +2676,7 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 105.41) (xy 205.74 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "30ef8ac9-a813-4118-8829-46e753dd9546")
-	)
-	(wire
-		(pts
-			(xy 226.06 31.75) (xy 247.65 31.75)
+			(xy 226.06 66.04) (xy 247.65 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2819,7 +2696,7 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 36.83) (xy 226.06 36.83)
+			(xy 229.87 71.12) (xy 226.06 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2829,7 +2706,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 31.75) (xy 247.65 69.85)
+			(xy 247.65 66.04) (xy 247.65 69.85)
 		)
 		(stroke
 			(width 0)
@@ -2849,33 +2726,13 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 80.01) (xy 215.9 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "42b96822-b29a-43af-b3fa-2fd096c8e79d")
-	)
-	(wire
-		(pts
-			(xy 184.15 66.04) (xy 184.15 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4331bb96-03dd-4568-94bd-88b547342813")
-	)
-	(wire
-		(pts
 			(xy 81.28 152.4) (xy 93.98 152.4)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "44595e46-a7ce-4d56-80b3-bb32206ea4ff")
+		(uuid "44857db9-bbbc-44c2-9c57-3f336d72ef02")
 	)
 	(wire
 		(pts
@@ -2889,36 +2746,6 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 152.4) (xy 132.08 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "463728b4-fbbd-4391-8110-048200b0ee7b")
-	)
-	(wire
-		(pts
-			(xy 119.38 152.4) (xy 132.08 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ce6dba1-f441-4c14-8b61-19ff0e12778c")
-	)
-	(wire
-		(pts
-			(xy 199.39 107.95) (xy 205.74 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d82393e-7ce5-4004-8d91-2094e75c081f")
-	)
-	(wire
-		(pts
 			(xy 217.17 116.84) (xy 217.17 118.11)
 		)
 		(stroke
@@ -2929,7 +2756,7 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 20.32) (xy 214.63 22.86)
+			(xy 214.63 54.61) (xy 214.63 57.15)
 		)
 		(stroke
 			(width 0)
@@ -2949,16 +2776,6 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 69.85) (xy 199.39 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5ab1ef23-9c12-4b95-ab00-c98690ed142b")
-	)
-	(wire
-		(pts
 			(xy 93.98 139.7) (xy 93.98 142.24)
 		)
 		(stroke
@@ -2969,7 +2786,7 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 22.86) (xy 217.17 22.86)
+			(xy 214.63 57.15) (xy 217.17 57.15)
 		)
 		(stroke
 			(width 0)
@@ -2979,37 +2796,17 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 54.61) (xy 154.94 69.85)
+			(xy 176.53 91.44) (xy 176.53 100.33)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5f5956e3-6a91-4f0b-8254-c5e3bd45cedc")
+		(uuid "6536a4ef-ff3e-47cd-94dd-8ed43b7ac031")
 	)
 	(wire
 		(pts
-			(xy 119.38 149.86) (xy 119.38 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "644de44d-3969-4cc5-9254-a524cc540215")
-	)
-	(wire
-		(pts
-			(xy 119.38 139.7) (xy 119.38 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "65bf2d09-cafd-464a-af30-3dc12c8fc4d2")
-	)
-	(wire
-		(pts
-			(xy 199.39 105.41) (xy 199.39 107.95)
+			(xy 199.39 66.04) (xy 199.39 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3019,7 +2816,7 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 43.18) (xy 229.87 36.83)
+			(xy 229.87 77.47) (xy 229.87 71.12)
 		)
 		(stroke
 			(width 0)
@@ -3049,6 +2846,16 @@
 	)
 	(wire
 		(pts
+			(xy 93.98 139.7) (xy 107.95 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b063116-ecd1-4c53-bf42-e834e59f4777")
+	)
+	(wire
+		(pts
 			(xy 147.32 73.66) (xy 154.94 73.66)
 		)
 		(stroke
@@ -3059,43 +2866,23 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 81.28) (xy 215.9 82.55)
+			(xy 69.85 139.7) (xy 50.8 139.7)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "82305b5d-525b-4410-b804-3b082def4743")
+		(uuid "80aa6690-d859-4366-8772-9afebe4c4e9e")
 	)
 	(wire
 		(pts
-			(xy 147.32 81.28) (xy 184.15 81.28)
+			(xy 176.53 54.61) (xy 176.53 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "825bf7a9-6782-4c4f-b108-74f0d7753af1")
-	)
-	(wire
-		(pts
-			(xy 199.39 69.85) (xy 199.39 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "83b7470b-70d2-4a9f-ae76-6829abe43e6d")
-	)
-	(wire
-		(pts
-			(xy 215.9 58.42) (xy 215.9 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "845202ec-6987-4fbd-b6fd-9056520acf1a")
+		(uuid "816018e0-6438-4586-8330-5056b721a810")
 	)
 	(wire
 		(pts
@@ -3119,7 +2906,7 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 36.83) (xy 229.87 34.29)
+			(xy 229.87 71.12) (xy 229.87 68.58)
 		)
 		(stroke
 			(width 0)
@@ -3139,27 +2926,27 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 81.28) (xy 229.87 72.39)
+			(xy 199.39 66.04) (xy 205.74 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "92993d17-ddf7-4777-956d-b6e124e626de")
+		(uuid "8b41aaee-25dc-4d63-a853-6ae8f87e7f5a")
 	)
 	(wire
 		(pts
-			(xy 106.68 139.7) (xy 119.38 139.7)
+			(xy 199.39 81.28) (xy 199.39 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "96bea4bd-efc2-4abd-b2b4-139576d912ef")
+		(uuid "927b996c-c996-46d2-9960-e44385a7d8f6")
 	)
 	(wire
 		(pts
-			(xy 229.87 34.29) (xy 226.06 34.29)
+			(xy 229.87 68.58) (xy 226.06 68.58)
 		)
 		(stroke
 			(width 0)
@@ -3176,16 +2963,6 @@
 			(type default)
 		)
 		(uuid "a23501c0-043e-4e59-9e43-d2b9b7d24736")
-	)
-	(wire
-		(pts
-			(xy 106.68 142.24) (xy 106.68 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a3598fc7-0dce-42d2-ae45-7d00485e08f7")
 	)
 	(wire
 		(pts
@@ -3219,16 +2996,6 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 142.24) (xy 132.08 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a4dfe7a3-eee5-4852-84c6-bac3a755ea80")
-	)
-	(wire
-		(pts
 			(xy 109.22 88.9) (xy 99.06 88.9)
 		)
 		(stroke
@@ -3239,23 +3006,23 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 78.74) (xy 184.15 81.28)
+			(xy 69.85 152.4) (xy 50.8 152.4)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "aa26452a-e843-414c-ab40-b4716c7448fd")
+		(uuid "ad2933b6-234a-42e2-8a61-ef7b2079d381")
 	)
 	(wire
 		(pts
-			(xy 215.9 81.28) (xy 229.87 81.28)
+			(xy 199.39 107.95) (xy 199.39 146.05)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ad5263b7-1134-4910-9283-d152dc4efd78")
+		(uuid "ae1a915c-dfce-420c-ba01-58e5ed2c7080")
 	)
 	(wire
 		(pts
@@ -3279,13 +3046,23 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 91.44) (xy 184.15 100.33)
+			(xy 199.39 107.95) (xy 205.74 107.95)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c1229bd2-0a81-473f-9d27-bbe0a29f47a4")
+		(uuid "b7a14ab2-d31f-4a3f-b9af-eb1ff17d3687")
+	)
+	(wire
+		(pts
+			(xy 147.32 81.28) (xy 161.29 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf3a47d9-0805-4182-aec9-80af1640a6d6")
 	)
 	(wire
 		(pts
@@ -3319,16 +3096,6 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 139.7) (xy 119.38 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c5f01dc0-167e-4d5d-b609-832c552cea87")
-	)
-	(wire
-		(pts
 			(xy 251.46 68.58) (xy 251.46 69.85)
 		)
 		(stroke
@@ -3349,27 +3116,17 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 71.12) (xy 184.15 69.85)
+			(xy 107.95 152.4) (xy 93.98 152.4)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cee1be47-f385-48b8-9000-21ce1265f6a0")
+		(uuid "cce16d2b-83c1-467d-9774-df464550b1ed")
 	)
 	(wire
 		(pts
-			(xy 184.15 83.82) (xy 184.15 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d6def084-0abf-437b-9b9f-4932b855864b")
-	)
-	(wire
-		(pts
-			(xy 100.33 152.4) (xy 100.33 157.48)
+			(xy 81.28 152.4) (xy 81.28 157.48)
 		)
 		(stroke
 			(width 0)
@@ -3389,13 +3146,13 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 69.85) (xy 247.65 69.85)
+			(xy 199.39 105.41) (xy 205.74 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d8c366d3-1bb9-4eb5-9058-edb3db3d112e")
+		(uuid "d9d9be7a-67e0-4f6d-9efb-4119b529eaae")
 	)
 	(wire
 		(pts
@@ -3409,7 +3166,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 43.18) (xy 215.9 44.45)
+			(xy 215.9 77.47) (xy 215.9 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3449,17 +3206,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 72.39) (xy 229.87 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e6829acf-6543-4f63-843b-c6a94be19d68")
-	)
-	(wire
-		(pts
-			(xy 215.9 41.91) (xy 215.9 43.18)
+			(xy 215.9 76.2) (xy 215.9 77.47)
 		)
 		(stroke
 			(width 0)
@@ -3489,16 +3236,6 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 69.85) (xy 147.32 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f5070fb0-7719-4f56-ae51-42fe31fd01c1")
-	)
-	(wire
-		(pts
 			(xy 36.83 48.26) (xy 36.83 100.33)
 		)
 		(stroke
@@ -3509,33 +3246,13 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 149.86) (xy 106.68 152.4)
+			(xy 50.8 152.4) (xy 50.8 149.86)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f8f82579-7bd8-4c1b-98fa-9c8782b16296")
-	)
-	(wire
-		(pts
-			(xy 93.98 152.4) (xy 100.33 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f8fd476b-89fa-4d79-83f7-6101c04e3abd")
-	)
-	(wire
-		(pts
-			(xy 184.15 54.61) (xy 184.15 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa4bfe12-72a9-4933-91cc-d44349e3f663")
+		(uuid "fa71c5f6-7910-469b-af29-c07cfffb75b1")
 	)
 	(wire
 		(pts
@@ -3546,26 +3263,6 @@
 			(type default)
 		)
 		(uuid "fb3f51ab-9347-45dc-a6a9-b1d07f403963")
-	)
-	(wire
-		(pts
-			(xy 100.33 152.4) (xy 106.68 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fc6da9c7-85e7-47f5-ba11-882df8c87e61")
-	)
-	(wire
-		(pts
-			(xy 205.74 31.75) (xy 199.39 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fc9aca63-ab1c-43f9-97f7-d262fdc80656")
 	)
 	(wire
 		(pts
@@ -3670,142 +3367,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 119.38 137.16 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "02265d54-d686-44a5-b1fa-11c1fd8cb1a9")
-		(property "Reference" "#PWR018"
-			(at 119.38 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 119.38 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 119.38 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 119.38 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 119.38 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "44dd1ba2-1d2d-4517-8534-be05d963dd7f")
-		)
-		(instances
-			(project "RF-Wifi-Bridge"
-				(path "/61894b8e-1a5d-4035-b828-20ca59de7cd5"
-					(reference "#PWR018")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 184.15 87.63 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "078edf8a-91f0-4a8a-b668-0965c5640ecb")
-		(property "Reference" "R2"
-			(at 186.69 86.3599 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "6k8"
-			(at 186.69 88.8999 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 182.372 87.63 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 184.15 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 184.15 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "a4dc4343-4baf-4445-9b90-d2a43150fbb8")
-		)
-		(pin "1"
-			(uuid "17772ee9-d786-449d-99a8-2c977286504c")
-		)
-		(instances
-			(project "RF-Wifi-Bridge"
-				(path "/61894b8e-1a5d-4035-b828-20ca59de7cd5"
-					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
 		(at 81.28 137.16 0)
 		(unit 1)
@@ -3866,72 +3427,6 @@
 			(project "RF-Wifi-Bridge"
 				(path "/61894b8e-1a5d-4035-b828-20ca59de7cd5"
 					(reference "#PWR019")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 215.9 82.55 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0e587e59-133e-4625-badc-6bfad995c624")
-		(property "Reference" "#PWR06"
-			(at 215.9 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 215.9 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 215.9 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 215.9 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 215.9 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "01df2de5-872c-427f-a60c-a3ae0e353ac5")
-		)
-		(instances
-			(project "RF-Wifi-Bridge"
-				(path "/61894b8e-1a5d-4035-b828-20ca59de7cd5"
-					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -4048,76 +3543,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 184.15 62.23 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1932b055-67f9-4b2b-a953-42c21e456710")
-		(property "Reference" "R3"
-			(at 186.69 60.9599 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10k"
-			(at 186.69 63.4999 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 185.928 62.23 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 184.15 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 184.15 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "70e32aca-1392-4e26-9640-0cfaac0fc1a8")
-		)
-		(pin "1"
-			(uuid "bd76ace2-90ce-45eb-a738-6e4fdc7993cd")
-		)
-		(instances
-			(project "RF-Wifi-Bridge"
-				(path "/61894b8e-1a5d-4035-b828-20ca59de7cd5"
-					(reference "R3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 154.94 100.33 0)
 		(unit 1)
@@ -4184,142 +3609,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 132.08 146.05 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1c2d91b5-0124-431c-a875-854ac6c3ab7e")
-		(property "Reference" "C6"
-			(at 135.89 143.8909 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100u"
-			(at 135.89 146.4309 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
-			(at 133.0452 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 132.08 146.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Polarized capacitor"
-			(at 132.08 146.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f3749bb1-b696-45e5-b0f7-c593c5c9b809")
-		)
-		(pin "2"
-			(uuid "65e25297-5bcb-493d-8700-dbec4d4151f8")
-		)
-		(instances
-			(project "RF-Wifi-Bridge"
-				(path "/61894b8e-1a5d-4035-b828-20ca59de7cd5"
-					(reference "C6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 184.15 54.61 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2891315c-7549-448b-93f3-a85828ee633b")
-		(property "Reference" "#PWR020"
-			(at 184.15 58.42 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 184.15 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 184.15 54.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 184.15 54.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 184.15 54.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "36b89d52-8d91-43fb-9362-91b57b6f7b8a")
-		)
-		(instances
-			(project "RF-Wifi-Bridge"
-				(path "/61894b8e-1a5d-4035-b828-20ca59de7cd5"
-					(reference "#PWR020")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 217.17 157.48 0)
 		(unit 1)
@@ -4380,72 +3669,6 @@
 			(project "RF-Wifi-Bridge"
 				(path "/61894b8e-1a5d-4035-b828-20ca59de7cd5"
 					(reference "#PWR08")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 214.63 20.32 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2e77d56f-6013-4845-834b-b664163febca")
-		(property "Reference" "#PWR010"
-			(at 214.63 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 214.63 15.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 214.63 20.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 214.63 20.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 214.63 20.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "dfd9c408-e7c0-471a-bbd6-0579bb4d0cd3")
-		)
-		(instances
-			(project "RF-Wifi-Bridge"
-				(path "/61894b8e-1a5d-4035-b828-20ca59de7cd5"
-					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -4810,44 +4033,33 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 184.15 74.93 180)
+		(lib_id "74xGxx:74LVC1G17")
+		(at 171.45 81.28 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "5aaecd94-f221-434b-b118-805db837925d")
-		(property "Reference" "R1"
-			(at 186.69 73.6599 0)
+		(uuid "53d438e8-5075-41ed-8114-b1c67ac305ea")
+		(property "Reference" "U7"
+			(at 185.42 76.3268 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "3k3"
-			(at 186.69 76.1999 0)
+		(property "Value" "74LVC1G17"
+			(at 185.42 78.8668 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 185.928 74.93 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 184.15 74.93 0)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 173.99 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4855,8 +4067,18 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 184.15 74.93 0)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf"
+			(at 171.45 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "Single Schmitt Buffer Gate, Low-Voltage CMOS"
+			(at 171.45 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4864,16 +4086,25 @@
 				(hide yes)
 			)
 		)
-		(pin "2"
-			(uuid "091b03d8-597b-469c-a9bb-667beca2c149")
+		(pin "4"
+			(uuid "6ad0d0d4-5c0c-45ea-9400-1d1709d84233")
+		)
+		(pin "5"
+			(uuid "04d46740-5d6e-43a3-805c-3488b18d7f3c")
+		)
+		(pin "3"
+			(uuid "0c42f551-d5f7-4edf-b456-6a229ab76c6b")
 		)
 		(pin "1"
-			(uuid "a7d405f2-3b19-4e85-93a1-7840bc5f176d")
+			(uuid "ec603606-27ae-4247-9a41-fe4d6e68bd75")
+		)
+		(pin "2"
+			(uuid "aad86d96-f956-4688-8956-6cd457dc1fe1")
 		)
 		(instances
 			(project "RF-Wifi-Bridge"
 				(path "/61894b8e-1a5d-4035-b828-20ca59de7cd5"
-					(reference "R1")
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -4943,138 +4174,6 @@
 			(project "RF-Wifi-Bridge"
 				(path "/61894b8e-1a5d-4035-b828-20ca59de7cd5"
 					(reference "AE1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 184.15 100.33 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "621cbe9f-c3e3-4b93-a4f4-2ea0d87d4a53")
-		(property "Reference" "#PWR014"
-			(at 184.15 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 184.15 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 184.15 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 184.15 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 184.15 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "7a387251-b985-417d-afc7-bbb104e36a2c")
-		)
-		(instances
-			(project "RF-Wifi-Bridge"
-				(path "/61894b8e-1a5d-4035-b828-20ca59de7cd5"
-					(reference "#PWR014")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 217.17 134.62 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "765eef4a-130b-4b56-9976-690a12fb26b1")
-		(property "Reference" "#PWR013"
-			(at 217.17 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 217.17 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 217.17 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 217.17 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 217.17 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "c0ed4704-3149-4a2a-8538-16224d7216ea")
-		)
-		(instances
-			(project "RF-Wifi-Bridge"
-				(path "/61894b8e-1a5d-4035-b828-20ca59de7cd5"
-					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -5287,17 +4386,35 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 154.94 54.61 0)
+		(lib_id "Device:C_Polarized")
+		(at 107.95 146.05 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8d6b48e3-28ff-4500-9dc3-c5a38aa98f0e")
-		(property "Reference" "#PWR02"
-			(at 154.94 58.42 0)
+		(uuid "8b1664a7-b016-402b-91e9-5afc7d0fff15")
+		(property "Reference" "C6"
+			(at 115.824 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100u"
+			(at 117.348 147.066 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
+			(at 106.9848 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5305,16 +4422,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+5V"
-			(at 154.94 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 154.94 54.61 0)
+		(property "Datasheet" "~"
+			(at 107.95 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5322,8 +4431,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
-			(at 154.94 54.61 0)
+		(property "Description" "Polarized capacitor"
+			(at 107.95 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5331,22 +4440,16 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 154.94 54.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
+		(pin "2"
+			(uuid "e867a3ed-9a9d-4bee-addb-8fad7d1175b9")
 		)
 		(pin "1"
-			(uuid "e4b7cbbe-393a-4b07-87c9-2657d286795b")
+			(uuid "c853b522-0c3b-4d44-b335-dbe7d7c46b43")
 		)
 		(instances
 			(project "RF-Wifi-Bridge"
 				(path "/61894b8e-1a5d-4035-b828-20ca59de7cd5"
-					(reference "#PWR02")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -5552,6 +4655,142 @@
 			(project "RF-Wifi-Bridge"
 				(path "/61894b8e-1a5d-4035-b828-20ca59de7cd5"
 					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 176.53 54.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a414c994-8156-4811-996d-3579c1b77d83")
+		(property "Reference" "#PWR011"
+			(at 176.53 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 176.53 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 176.53 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 176.53 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "470fcfa2-3229-45ed-971e-5980564e306d")
+		)
+		(instances
+			(project "RF-Wifi-Bridge"
+				(path "/61894b8e-1a5d-4035-b828-20ca59de7cd5"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 50.8 146.05 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a81122db-2bf6-4597-bec8-a15d1c979228")
+		(property "Reference" "C3"
+			(at 54.61 144.7799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 54.61 147.3199 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Rect_L4.6mm_W3.0mm_P2.50mm_MKS02_FKP02"
+			(at 51.7652 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 50.8 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 50.8 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "316c6562-5208-4d8c-94a5-a9d7dc9cd622")
+		)
+		(pin "1"
+			(uuid "784632fd-f118-4637-8adf-7732504b2d29")
+		)
+		(instances
+			(project "RF-Wifi-Bridge"
+				(path "/61894b8e-1a5d-4035-b828-20ca59de7cd5"
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -5773,35 +5012,17 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 106.68 146.05 0)
+		(lib_id "power:GND")
+		(at 176.53 100.33 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "cdcc7f07-d5e1-4e18-8a0a-3b718fa0157f")
-		(property "Reference" "C3"
-			(at 110.49 144.7799 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 110.49 147.3199 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:C_Rect_L4.6mm_W3.0mm_P2.50mm_MKS02_FKP02"
-			(at 107.6452 149.86 0)
+		(uuid "cf67b0f6-55f4-467d-8db0-2f273e82b28d")
+		(property "Reference" "#PWR012"
+			(at 176.53 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5809,8 +5030,16 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 106.68 146.05 0)
+		(property "Value" "GND"
+			(at 176.53 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 176.53 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5818,8 +5047,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 106.68 146.05 0)
+		(property "Datasheet" ""
+			(at 176.53 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5827,16 +5056,22 @@
 				(hide yes)
 			)
 		)
-		(pin "2"
-			(uuid "83c66354-0ae5-4afc-8f0c-52ff2d2fa8d6")
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 176.53 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
 		(pin "1"
-			(uuid "d4549799-d372-4d7a-a133-846b9639de64")
+			(uuid "c001aac6-08bc-48f4-9a4a-53fcfce54fbb")
 		)
 		(instances
 			(project "RF-Wifi-Bridge"
 				(path "/61894b8e-1a5d-4035-b828-20ca59de7cd5"
-					(reference "C3")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -5910,7 +5145,7 @@
 	)
 	(symbol
 		(lib_id "RF_Modules:RXB6-Receiver")
-		(at 215.9 31.75 0)
+		(at 215.9 66.04 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5918,7 +5153,7 @@
 		(dnp no)
 		(uuid "d78f6c47-ef71-4a12-a821-775762d09e7c")
 		(property "Reference" "U2"
-			(at 219.456 20.32 0)
+			(at 219.456 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5927,7 +5162,7 @@
 			)
 		)
 		(property "Value" "RXB6-Receiver"
-			(at 218.948 23.114 0)
+			(at 218.948 57.404 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5936,7 +5171,7 @@
 			)
 		)
 		(property "Footprint" "RF_Modules:RXB6_Receiver_THT"
-			(at 215.9 24.13 0)
+			(at 215.9 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5945,7 +5180,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.makershop.de/download/rxb6_datasheet.pdf"
-			(at 217.17 8.89 0)
+			(at 217.17 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5954,7 +5189,7 @@
 			)
 		)
 		(property "Description" "Originally created by KHit6"
-			(at 215.646 6.604 0)
+			(at 215.646 40.894 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5996,87 +5231,8 @@
 		)
 	)
 	(symbol
-		(lib_id "RF_Modules:RXB8-Receiver")
-		(at 215.9 69.85 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "df356143-910d-4d5d-b406-d1919b83c825")
-		(property "Reference" "U3"
-			(at 218.0433 58.42 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "RXB8-Receiver"
-			(at 218.0433 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "RF_Modules:RXB8_Receiver_THT"
-			(at 215.9 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.eeant.com/datasheet/et-rxb-8.pdf"
-			(at 216.408 46.482 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Originally created by KHit6"
-			(at 215.392 44.196 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "5"
-			(uuid "ed316166-38f2-4257-ac1f-9e9c8ba84854")
-		)
-		(pin "2"
-			(uuid "04780a8a-aafd-4ff3-a5fe-f1d48aa06fd9")
-		)
-		(pin "4"
-			(uuid "d2bab5b3-0c6a-451d-af25-5eff34a5342b")
-		)
-		(pin "3"
-			(uuid "7bb283bd-93aa-4a50-84c8-5d57eccce4db")
-		)
-		(pin "1"
-			(uuid "8bdd8ed5-165f-414f-8149-1da3c9ac5e91")
-		)
-		(instances
-			(project "RF-Wifi-Bridge"
-				(path "/61894b8e-1a5d-4035-b828-20ca59de7cd5"
-					(reference "U3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 100.33 157.48 0)
+		(at 81.28 157.48 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6085,7 +5241,7 @@
 		(fields_autoplaced yes)
 		(uuid "e0bcf5fe-6f70-413e-9cd1-2ccd777846d6")
 		(property "Reference" "#PWR017"
-			(at 100.33 163.83 0)
+			(at 81.28 163.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6094,7 +5250,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 100.33 162.56 0)
+			(at 81.28 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6102,7 +5258,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 100.33 157.48 0)
+			(at 81.28 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6111,7 +5267,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 157.48 0)
+			(at 81.28 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6120,7 +5276,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 100.33 157.48 0)
+			(at 81.28 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6141,35 +5297,17 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 119.38 146.05 0)
+		(lib_id "power:+3V3")
+		(at 214.63 54.61 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "e664e71a-34f9-4366-835e-6427eb7bd324")
-		(property "Reference" "C4"
-			(at 123.19 144.7799 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 123.19 147.3199 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:C_Rect_L4.6mm_W3.0mm_P2.50mm_MKS02_FKP02"
-			(at 120.3452 149.86 0)
+		(uuid "e6cdded3-a3ba-4f64-9409-0c572e3be918")
+		(property "Reference" "#PWR02"
+			(at 214.63 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6177,8 +5315,16 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 119.38 146.05 0)
+		(property "Value" "+3V3"
+			(at 214.63 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 214.63 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6186,8 +5332,17 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 119.38 146.05 0)
+		(property "Datasheet" ""
+			(at 214.63 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 214.63 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6196,15 +5351,78 @@
 			)
 		)
 		(pin "1"
-			(uuid "4a39466b-a61f-48f0-9d32-14bed7122cba")
-		)
-		(pin "2"
-			(uuid "ad96c64a-26ca-49c5-b2d9-8aa4b45cbc77")
+			(uuid "84dc7c0b-36c9-49b8-82ce-c76b09d70f6d")
 		)
 		(instances
 			(project "RF-Wifi-Bridge"
 				(path "/61894b8e-1a5d-4035-b828-20ca59de7cd5"
-					(reference "C4")
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 217.17 96.52 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e7bf1699-eb63-4404-964a-cb2726b43660")
+		(property "Reference" "#PWR06"
+			(at 217.17 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 217.17 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 217.17 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 217.17 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 217.17 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "15449f72-c964-48ce-96fb-ba57c7027834")
+		)
+		(instances
+			(project "RF-Wifi-Bridge"
+				(path "/61894b8e-1a5d-4035-b828-20ca59de7cd5"
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -6281,17 +5499,17 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 215.9 44.45 0)
+		(lib_id "power:+3V3")
+		(at 217.17 134.62 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "f0d7d02d-05e6-4d8f-af97-32781f31987a")
-		(property "Reference" "#PWR05"
-			(at 215.9 50.8 0)
+		(uuid "efc68a76-538f-4fcd-9701-6f57f0a571e3")
+		(property "Reference" "#PWR010"
+			(at 217.17 138.43 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6299,8 +5517,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
-			(at 215.9 49.53 0)
+		(property "Value" "+3V3"
+			(at 217.17 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6308,7 +5526,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 215.9 44.45 0)
+			(at 217.17 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6317,7 +5535,73 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.9 44.45 0)
+			(at 217.17 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 217.17 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0ff452e0-5277-4085-838c-cb11f092f87e")
+		)
+		(instances
+			(project "RF-Wifi-Bridge"
+				(path "/61894b8e-1a5d-4035-b828-20ca59de7cd5"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 215.9 78.74 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f0d7d02d-05e6-4d8f-af97-32781f31987a")
+		(property "Reference" "#PWR05"
+			(at 215.9 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 215.9 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 215.9 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6326,7 +5610,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 215.9 44.45 0)
+			(at 215.9 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6341,138 +5625,6 @@
 			(project "RF-Wifi-Bridge"
 				(path "/61894b8e-1a5d-4035-b828-20ca59de7cd5"
 					(reference "#PWR05")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 215.9 58.42 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f2855a5c-0a2c-44af-a37a-f1b60d73c410")
-		(property "Reference" "#PWR011"
-			(at 215.9 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 215.9 53.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 215.9 58.42 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 215.9 58.42 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 215.9 58.42 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b2a5d233-689c-467c-8e72-fbe405bcab62")
-		)
-		(instances
-			(project "RF-Wifi-Bridge"
-				(path "/61894b8e-1a5d-4035-b828-20ca59de7cd5"
-					(reference "#PWR011")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 217.17 96.52 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f967c832-62a9-4744-9917-7a2021989fdd")
-		(property "Reference" "#PWR012"
-			(at 217.17 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 217.17 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 217.17 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 217.17 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 217.17 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "40562063-cedf-4a61-b802-5ba70d70d0bc")
-		)
-		(instances
-			(project "RF-Wifi-Bridge"
-				(path "/61894b8e-1a5d-4035-b828-20ca59de7cd5"
-					(reference "#PWR012")
 					(unit 1)
 				)
 			)
