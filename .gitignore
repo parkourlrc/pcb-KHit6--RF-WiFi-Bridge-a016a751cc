@@ -35,3 +35,4 @@ production_files/*.zip
 *.log
 *.raw
 *-cache
+docs/local
