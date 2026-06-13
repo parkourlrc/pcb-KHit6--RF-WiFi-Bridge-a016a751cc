@@ -6,212 +6,11 @@
 	(paper "A4")
 	(title_block
 		(title "RF-Wifi-Bridge")
-		(date "2026-05-28")
-		(rev "2.1")
+		(date "2026-06-13")
+		(rev "3.0")
 		(company "Copyright KHit6@gmx.net (according to LICENCE.txt)")
 	)
 	(lib_symbols
-		(symbol "74xGxx:74LVC1G17"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at 0 3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "74LVC1G17"
-				(at 0 -3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at -2.54 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf"
-				(at 0 -6.35 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-					(hide yes)
-				)
-			)
-			(property "Description" "Single Schmitt Buffer Gate, Low-Voltage CMOS"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "Single Gate Buff Schmitt LVC CMOS"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "SOT?23* SOT?553* Texas?R-PDSO-G5?DCK* Texas?R-PDSO-N5?DRL* Texas?X2SON*0.8x0.8mm*P0.48mm*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "74LVC1G17_0_1"
-				(polyline
-					(pts
-						(xy -7.62 6.35) (xy -7.62 -6.35) (xy 5.08 0) (xy -7.62 6.35)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.81 -1.27) (xy -2.54 -1.27) (xy -2.54 1.27) (xy -1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -1.27) (xy -1.27 -1.27) (xy -1.27 1.27) (xy 0 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "74LVC1G17_1_1"
-				(pin input line
-					(at -12.7 0 0)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at -7.62 5.08 180)
-					(length 5.08)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -5.08 10.16 270)
-					(length 5.08)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -5.08 -10.16 90)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 10.16 0 180)
-					(length 5.08)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:Antenna_Shield"
 			(pin_numbers
 				(hide yes)
@@ -2459,12 +2258,6 @@
 		(uuid "544b2f63-7b32-4a4b-8632-713951892c6a")
 	)
 	(junction
-		(at 177.8 45.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "679ca1e9-36a3-4776-8e24-71b1547f6a52")
-	)
-	(junction
 		(at 199.39 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2670,16 +2463,6 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 107.95) (xy 199.39 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1746072f-c7ac-47cd-8195-035b61d54119")
-	)
-	(wire
-		(pts
 			(xy 247.65 146.05) (xy 228.6 146.05)
 		)
 		(stroke
@@ -2820,16 +2603,6 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 45.72) (xy 177.8 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "444b0367-8fc2-4fdc-b540-7d4b29efd7a8")
-	)
-	(wire
-		(pts
 			(xy 217.17 134.62) (xy 217.17 137.16)
 		)
 		(stroke
@@ -2930,16 +2703,6 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 118.11) (xy 177.8 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6536a4ef-ff3e-47cd-94dd-8ed43b7ac031")
-	)
-	(wire
-		(pts
 			(xy 229.87 77.47) (xy 229.87 71.12)
 		)
 		(stroke
@@ -2977,16 +2740,6 @@
 			(type default)
 		)
 		(uuid "80aa6690-d859-4366-8772-9afebe4c4e9e")
-	)
-	(wire
-		(pts
-			(xy 177.8 45.72) (xy 177.8 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "816018e0-6438-4586-8330-5056b721a810")
 	)
 	(wire
 		(pts
@@ -3150,7 +2903,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 107.95) (xy 162.56 107.95)
+			(xy 148.59 107.95) (xy 199.39 107.95)
 		)
 		(stroke
 			(width 0)
@@ -3350,7 +3103,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 45.72) (xy 177.8 45.72)
+			(xy 156.21 45.72) (xy 194.31 45.72)
 		)
 		(stroke
 			(width 0)
@@ -4081,89 +3834,11 @@
 		)
 	)
 	(symbol
-		(lib_id "74xGxx:74LVC1G17")
-		(at 172.72 107.95 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "53d438e8-5075-41ed-8114-b1c67ac305ea")
-		(property "Reference" "U7"
-			(at 186.69 102.9968 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "74LVC1G17"
-			(at 186.69 105.5368 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 175.26 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf"
-			(at 172.72 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Description" "Single Schmitt Buffer Gate, Low-Voltage CMOS"
-			(at 172.72 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "4"
-			(uuid "6ad0d0d4-5c0c-45ea-9400-1d1709d84233")
-		)
-		(pin "5"
-			(uuid "04d46740-5d6e-43a3-805c-3488b18d7f3c")
-		)
-		(pin "3"
-			(uuid "0c42f551-d5f7-4edf-b456-6a229ab76c6b")
-		)
-		(pin "1"
-			(uuid "ec603606-27ae-4247-9a41-fe4d6e68bd75")
-		)
-		(pin "2"
-			(uuid "aad86d96-f956-4688-8956-6cd457dc1fe1")
-		)
-		(instances
-			(project "RF-Wifi-Bridge"
-				(path "/61894b8e-1a5d-4035-b828-20ca59de7cd5"
-					(reference "U7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:Antenna_Shield")
 		(at 261.62 43.18 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(uuid "5ef4148e-768c-4bec-bb43-96f80650f0a3")
@@ -4299,7 +3974,7 @@
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(uuid "80bbee71-1580-4f3e-b925-013a60d84cb1")
@@ -4921,72 +4596,6 @@
 			(project "RF-Wifi-Bridge"
 				(path "/61894b8e-1a5d-4035-b828-20ca59de7cd5"
 					(reference "C5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 177.8 127 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cf67b0f6-55f4-467d-8db0-2f273e82b28d")
-		(property "Reference" "#PWR012"
-			(at 177.8 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 177.8 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 177.8 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 177.8 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 177.8 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "c001aac6-08bc-48f4-9a4a-53fcfce54fbb")
-		)
-		(instances
-			(project "RF-Wifi-Bridge"
-				(path "/61894b8e-1a5d-4035-b828-20ca59de7cd5"
-					(reference "#PWR012")
 					(unit 1)
 				)
 			)

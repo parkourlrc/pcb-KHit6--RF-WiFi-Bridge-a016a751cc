@@ -2,7 +2,7 @@
 
 # This project aims to design a simple RF-Wifi-Bridge mainly to receive RF (433 MHz) sensor data from inexpensive battery supplied sensors. 
 
-Nevertheless, it offers a RF transmitter,too. 
+### Nevertheless, it offers a RF transmitter, too. 
 
 Also it should be a replacement for Sonoff's RF-Bridge. RF-Bridge mostly must be hardware modified and lacks an easy way to directly install a custom firmware. Shortly, it is complicated in use.
 
@@ -18,46 +18,48 @@ My main goal was to receive sensor data from low cost TFA (or LaCrosse) 433 Mhz 
   * Feed-through for mounting the external antenna used with Xiao modules on the bottom of the case.
   * Designed for a standard off-the-shelf housing from BOX4u.
 
-## Resources
+## Miscellaneous
 
   * PIN 1 (GPIO05 with the ESP32-C3 supermini) transmits bit stream data to the SYN115 module
   * PIN 6 of the module (GPIO10 with the ESP32-C3 supermini) brightens a LED when the pin is pulled to low. 
   * PIN 13 (GPIO04 with the ESP32-C3 supermini) receives bit stream data from one of the RF receive modules.
   * Power supplied from USB via the used ESP32 module.
+  * The microcontroller module is directly soldered to the PCB without headers.
+  * The Xiao modules provide less terminals than then ESP32-C3 supermini modules. Please mount the modules aligned to the PCB's edge.
+
+## License
+Please consider LICENSE.txt
 
 ## Emphasis
 
 This project wouldn't be possible without [KiCad](https://www.kicad.org/) . KiCad is a great tool.
 
 
-## Possible Modules to use
+## Some impressions
 
-![RXB6 module](docs/RXB6-Module.jpg)
+![Layout](docs/layout-Rev-3.0.0.png)
 
-### RXB6 Module
-
-
-![RXB12 module](docs/RXB12-Module.jpg)
-
-### RXB12 Module
+### Layout of Revision 3.0
 
 
-![SYN480R module](docs/SYN480R-Module.jpg)
+![Rev-2.1](docs/Rev-2.1-with-SYN480R.jpg)
 
-### SNY480R Module
+### Revision 2.1 with a SYN480R module assembled
+
+
+![housing](docs/housing+rxb6.jpg)
+
+### Housing with a RXB6 module assembled
+
+
+![Xiao module](docs/xiao-esp32-s3.jpg)
+
+### Xiao ESP32-S3 with external antenna. Please consider the different mounting compared to ESP32-C3 Supermini modules.
 
 
 ![SYN115 module](docs/SYN115-Module.jpg)
 
 ### SYN115 Module for transmission
-
-
-## The intended case
-
-![Box4ucase](docs/box4u.png)
-
-### Designed for a Box4u case
-
 
 
 (c) 2026 KHit6
