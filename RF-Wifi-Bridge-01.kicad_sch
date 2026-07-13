@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "RF-Wifi-Bridge")
-		(date "2026-06-13")
-		(rev "3.0")
+		(date "2026-07-05")
+		(rev "4.0")
 		(company "Copyright KHit6@gmx.net (according to LICENCE.txt)")
 	)
 	(lib_symbols
