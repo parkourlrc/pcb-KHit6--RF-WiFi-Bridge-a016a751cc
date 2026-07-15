@@ -232,7 +232,7 @@
 			)
 		)
 		(property "Value" "E07-M1101SD"
-			(at 9.144 -20.574 0)
+			(at 8.382 -22.098 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -277,8 +277,8 @@
 		)
 		(symbol "CC1101-Tranceiver-blue_0_1"
 			(rectangle
-				(start -7.62 -3.81)
-				(end 7.62 -19.05)
+				(start -7.62 -5.08)
+				(end 7.62 -20.32)
 				(stroke
 					(width 0)
 					(type default)
@@ -361,8 +361,26 @@
 					)
 				)
 			)
+			(pin tri_state line
+				(at -10.16 -17.78 0)
+				(length 2.54)
+				(name "Ant."
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin power_in line
-				(at 0 -1.27 270)
+				(at 0 -2.54 270)
 				(length 2.54)
 				(name "VCC"
 					(effects
@@ -380,7 +398,7 @@
 				)
 			)
 			(pin power_in line
-				(at 0 -21.59 90)
+				(at 0 -22.86 90)
 				(length 2.54)
 				(name "GND"
 					(effects
